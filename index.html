@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Temosho Media Administrative AI</title>
-<meta name="description" content="Never miss another customer inquiry. Temosho Media Administrative AI answers calls and inquiries 24/7, captures leads and books them into your calendar. 30-day paid trial for $200, then $350/month.">
+<meta name="description" content="Get more leads and never miss another inquiry. Temosho Media runs targeted digital marketing and connects Administrative AI to capture inquiries 24/7. AI capture from $350/month, with digital marketing from $799/month.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=DM+Serif+Display&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lexend:wght@500;700&family=Manrope:wght@600;800&family=Outfit:wght@500;700&family=Plus+Jakarta+Sans:wght@600;800&family=Poppins:wght@500;700&family=Rubik:wght@500;700&family=Sora:wght@500;700&family=Space+Grotesk:wght@500;700&family=Urbanist:wght@600;800&display=swap" rel="stylesheet">
@@ -479,6 +479,29 @@
   .inc-grid div{display:flex; gap:10px; align-items:flex-start; font-size:0.95rem;}
   .inc-grid svg{flex:none; width:19px; height:19px; margin-top:2px; stroke:var(--blue); fill:none; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round;}
   .pricing .faq-title{text-align:center; font-weight:800; font-size:1.6rem; margin:76px 0 26px;}
+  .engine{display:grid; grid-template-columns:repeat(4,1fr); gap:30px; margin:0 0 44px; position:relative;}
+  @media(max-width:1000px){.engine{grid-template-columns:1fr 1fr; gap:18px;}} @media(max-width:560px){.engine{grid-template-columns:1fr;}}
+  .eng-step{position:relative; background:#f4f7fd; border:1px solid var(--line); border-radius:20px; padding:22px 20px;}
+  .eng-step.hl{background:#07090f; color:#fff; border-color:#07090f;} .eng-step.hl h3{color:#fff;} .eng-step.hl p{color:#a9b4c9;}
+  @media(min-width:1001px){.eng-step:not(:last-child)::after{content:"\2192"; position:absolute; right:-23px; top:50%; transform:translateY(-50%); font-family:var(--mono); font-size:1.2rem; color:var(--blue);}}
+  .eng-n{width:34px; height:34px; border-radius:50%; background:var(--blue); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; margin-bottom:14px;}
+  .eng-step h3{font-size:1.1rem; margin-bottom:6px;} .eng-step p{margin:0; font-size:0.9rem; color:var(--muted);}
+  .plans3{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; max-width:1100px; margin:0 auto; align-items:stretch;}
+  @media(max-width:960px){.plans3{grid-template-columns:1fr; max-width:480px;}}
+  .plan3{position:relative; display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:26px; padding:34px 28px 30px;}
+  .plan3.rec{background:#07090f; color:#fff; border-color:#07090f; box-shadow:0 30px 70px rgba(11,18,32,0.3);}
+  @media(min-width:961px){.plan3.rec{transform:translateY(-10px);}}
+  .p3-flag{position:absolute; top:-13px; left:50%; transform:translateX(-50%); background:var(--blue); color:#fff; font-family:var(--mono); font-size:0.66rem; letter-spacing:0.08em; text-transform:uppercase; padding:5px 14px; border-radius:40px; white-space:nowrap;}
+  .p3-tier{font-weight:800; font-size:1.3rem; margin-bottom:8px;}
+  .p3-for{margin:0 0 20px; font-size:0.92rem; color:var(--muted);} .plan3.rec .p3-for{color:#a9b4c9;}
+  .p3-price{font-weight:800; font-size:clamp(2rem,3.4vw,2.5rem); letter-spacing:-0.02em; line-height:1.05;}
+  .p3-price small{font-family:var(--mono); font-weight:400; font-size:0.85rem; letter-spacing:0; color:var(--muted); margin-left:4px;} .plan3.rec .p3-price small{color:#8ea0c4;}
+  .p3-sub{font-size:0.86rem; color:var(--muted); margin:6px 0 16px;} .plan3.rec .p3-sub{color:#a9b4c9;}
+  .p3-ad{font-size:0.86rem; background:var(--ice); border-radius:12px; padding:10px 14px; margin-bottom:18px; color:var(--text);} .plan3.rec .p3-ad{background:rgba(37,99,235,0.25); color:#fff;}
+  .p3-list{list-style:none; margin:0 0 26px; padding:0; flex:1;}
+  .p3-list li{display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-top:1px solid var(--line); font-size:0.93rem;} .plan3.rec .p3-list li{border-top-color:rgba(255,255,255,0.14);}
+  .p3-list svg{flex:none; width:18px; height:18px; margin-top:2px; stroke:var(--blue); fill:none; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round;} .plan3.rec .p3-list svg{stroke:var(--sky);}
+  .plan3 .btn{text-align:center;} .plan3.rec .btn-blue{background:#fff; color:#07090f;}
   .foot-priv{font-size:0.8rem; margin-top:8px; color:#8ea0c4;}
 </style>
 </head>
@@ -504,14 +527,14 @@
   <div class="wrap hero2-grid">
     <div>
       <div class="eyebrow">AI Administrative Assistant Solutions</div>
-      <h1>Never Miss Another <em>Customer Inquiry.</em></h1>
-      <p class="h2-sub">Temosho Media Administrative AI connects an AI Intake Assistant to your current system. It answers calls, replies to website, email and social media inquiries, captures new leads and books them into your calendar, even when your team is busy or unavailable.</p>
-      <div class="h2-chips"><span>24/7 call answering</span><span>Email &amp; social replies</span><span>Lead capture</span><span>Human handoff</span></div>
+      <h1>Get more leads &amp; <em>never miss another inquiry</em></h1>
+      <p class="h2-sub">Temosho Media runs targeted digital marketing to generate high-value inquiries, then connects our Administrative AI to capture them 24/7. We manage the entire system for you, from traffic to tracking.</p>
+      <div class="h2-chips"><span>Targeted digital marketing</span><span>24/7 AI lead capture</span><span>Booked consultations</span><span>Traffic-to-tracking</span></div>
       <div class="h2-actions">
         <a class="btn btn-blue" href="#book">Book a Free Consultation</a>
         <a class="btn btn-line" href="#live">Watch the Demo</a>
       </div>
-      <div class="h2-price"><b>30-day paid trial for $200</b>, then $350/month</div>
+      <div class="h2-price">AI capture from <b>$350/month</b> &middot; with digital marketing from <b>$799/month</b></div>
     </div>
     <div class="hero-right">
       <div class="demo" id="demo">
@@ -567,9 +590,15 @@
 <section class="what2" id="what">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Solutions</div>
-      <h2>How much business are you losing to unanswered inquiries?</h2>
-      <p>When a prospect calls or messages, they often go with whoever replies first. Temosho Media Administrative AI makes sure that&rsquo;s you.</p>
+      <div class="eyebrow">The growth engine</div>
+      <h2>Get more inquiries in. Answer every one.</h2>
+      <p>We run targeted digital marketing to generate high-value inquiries, and connect our Administrative AI to capture them 24/7.</p>
+    </div>
+    <div class="engine">
+      <div class="eng-step"><div class="eng-n">1</div><h3>Traffic</h3><p>Targeted Google &amp; Meta ads bring in high-value local inquiries.</p></div>
+      <div class="eng-step hl"><div class="eng-n">2</div><h3>Capture</h3><p>Our AI greets new web, social and phone leads in real time, 24/7.</p></div>
+      <div class="eng-step"><div class="eng-n">3</div><h3>Booking</h3><p>It answers FAQs, gathers intake details and routes booked consultations to your current calendar.</p></div>
+      <div class="eng-step"><div class="eng-n">4</div><h3>Tracking</h3><p>Every interaction feeds your CRM, with monthly ROI tracking.</p></div>
     </div>
     <div class="bento">
       <div class="bc bc-crm">
@@ -605,7 +634,7 @@
       </div>
       <div class="bc bc-chat">
         <h3>A conversation, not a canned auto-reply</h3>
-        <p>Inquiries from your website booking form or email don&rsquo;t get a generic &ldquo;we received your message&rdquo;. They get a chat like ChatGPT, built for your business.</p>
+        <p>Instead of generic auto-replies, our AI greets your new web, social and phone leads in real time, answering FAQs, gathering intake details and routing booked consultations to your calendar.</p>
         <div class="cmp">
           <div class="cmp-no"><div class="cmp-tag"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>A generic auto-reply</div><p>&ldquo;Thanks for contacting us. We have received your message and will get back to you within 24&ndash;48 hours.&rdquo;</p></div>
           <div class="cmp-yes"><div class="cmp-tag"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>AI Intake Assistant</div>
@@ -622,9 +651,8 @@
         <div class="bc bc-s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><path d="M14 4v4M8 10v4M16 16v4"/></svg></div><h3>Other Custom Automated Workflows</h3><p>Built for you upon request.</p></div>
       </div>
     </div>
-    </div>
     <div class="w-dash safe"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.4-3.4 8.200-8 9-4.600-.8-8-4.600-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><p><b>Safe human handoff.</b> It works from information you approve, passes sensitive, complex or urgent inquiries to your team, and never replaces professional judgment.</p></div>
-    <div class="w-dash"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><p><b>One dashboard.</b> All automations are built &amp; managed from a single dashboard, with no multiple logins needed during setup.</p></div>
+    <div class="w-dash"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><p><b>We manage it all.</b> We manage the entire system for you, from traffic to tracking, so your staff never has to manage a new dashboard.</p></div>
     <div class="conn">
       <div class="conn-k">Connects to the tools you already use</div>
       <div class="conn-chips"><span>Gmail</span><span>Outlook</span><span>Google Calendar</span><span>Calendly</span><span>Cal.com</span><span>HubSpot</span><span>Pipedrive</span><span>Zoho CRM</span><span>Clio</span><span>MyCase</span><span>Leap</span></div>
@@ -783,24 +811,51 @@
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Pricing</div>
-      <h2>Start with a 30-day trial.</h2>
+      <h2>The Client Acquisition Engine</h2>
+      <p>Choose how much of the engine you need. Start with the AI, or add the marketing that fills it.</p>
     </div>
-    <div class="fees">
-      <div class="fee a"><div class="fee-label">30-day paid trial</div><div class="fee-amt">$200</div><p class="fee-note">Get access to Temosho Media Administrative AI and automate the customer service tasks that aren&rsquo;t currently monitored.</p></div>
-      <div class="fee b"><div class="fee-label">After 30 days</div><div class="fee-amt">$350<small>/month</small></div><p class="fee-note">Stop the service, or continue for just $350 a month.</p></div>
+    <div class="plans3">
+      <div class="plan3">
+        <div class="p3-tier">1. The AI Capture</div>
+        <p class="p3-for">Solo practitioners, small clinics and businesses that already have a marketing agency.</p>
+        <div class="p3-price">$350<small>/month</small></div>
+        <div class="p3-sub">after a $200, 30-day paid trial</div>
+        <div class="p3-ad"><b>Ad spend:</b> none</div>
+        <ul class="p3-list"><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Core AI Intake Assistant (web, SMS, social)</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>CRM integration</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>24/7 missed-call handling</span></li></ul>
+        <a class="btn btn-line" href="#book">Start with the trial</a>
+      </div>
+      <div class="plan3 rec">
+        <div class="p3-flag">Recommended</div>
+        <div class="p3-tier">2. The Local Growth Engine</div>
+        <p class="p3-for">Established local businesses that want to win more of their local market.</p>
+        <div class="p3-price">$799&ndash;$999<small>/month</small></div>
+        <div class="p3-sub">management fee, AI + marketing setup</div>
+        <div class="p3-ad"><b>Recommended ad spend:</b> $500&ndash;$1,500/month, paid directly to Google/Meta</div>
+        <ul class="p3-list"><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Core AI Intake Assistant, plus:</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Local Google/Meta ad campaign setup</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Ad copy creation</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Ongoing optimization</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Monthly ROI tracking</span></li></ul>
+        <a class="btn btn-blue" href="#book">Book a free consultation</a>
+      </div>
+      <div class="plan3">
+        <div class="p3-tier">3. Enterprise Scale</div>
+        <p class="p3-for">Multi-location businesses and large practices with multiple partners.</p>
+        <div class="p3-price">$1,500&ndash;$2,500<small>/month</small></div>
+        <div class="p3-sub">management fee</div>
+        <div class="p3-ad"><b>Ad spend:</b> $2,500+/month, paid directly to Google/Meta</div>
+        <ul class="p3-list"><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Full custom automated workflows</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Multi-location AI routing</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Cross-channel ad spend optimization</span></li></ul>
+        <a class="btn btn-line" href="#book">Book a free consultation</a>
+      </div>
     </div>
-    <div class="inc-grid"><div><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>AI phone answering</span></div><div><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Email, website &amp; social media replies</span></div><div><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Lead information collection</span></div><div><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Call and inquiry summaries</span></div><div><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Human handoff for sensitive matters</span></div><div><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>CRM &amp; calendar connection</span></div></div>
-    <p class="price-text"><b>Schedule a free consultation</b> to set up your 30-day paid trial. API costs, based on the inquiries you receive, are estimated for your business on the call. Extras like reminders, newsletters and custom workflows are quoted there too.</p>
-    <div class="price-cta"><a class="btn btn-blue" href="#book">Schedule a Free Consultation</a></div>
+    <p class="price-text"><b>Ad spend is paid directly to Google or Meta, not to us.</b> Your total estimate, including API costs based on the inquiries you receive, is given on your free consultation.</p>
     <h3 class="faq-title" id="faq">Good questions</h3>
     <div class="faq-grid">
-      <details><summary>Do you set it up and run it for me?</summary><p>Yes. I build it, connect it and keep improving it. You don&rsquo;t configure anything.</p></details>
+      <details><summary>Do you set it up and run it for me?</summary><p>Yes. We build it, connect it and keep improving it. You don&rsquo;t configure anything.</p></details>
+      <details><summary>Do you run the ads too?</summary><p>On the Local Growth Engine and Enterprise plans, yes. We set up, write, run and optimize your Google and Meta campaigns and report monthly ROI. Ad spend is paid directly to Google or Meta.</p></details>
+      <details><summary>Will my staff have to manage a new dashboard?</summary><p>No. We manage the entire system for you, from traffic to tracking.</p></details>
       <details><summary>Does it work with my current CRM?</summary><p>It connects directly to your existing system with zero downtime and no changes to how your staff works. We confirm your CRM on the call.</p></details>
       <details><summary>Is it just an auto-reply?</summary><p>No. It holds a real conversation, like a ChatGPT built for your business, answers the actual question and books or hands over.</p></details>
       <details><summary>What happens when it can&rsquo;t confidently answer?</summary><p>It collects the person&rsquo;s details, tells them your team will follow up, and sends you a summary. Sensitive, complex or urgent matters go straight to a person.</p></details>
       <details><summary>Is it safe to let an AI talk to my customers?</summary><p>It works from information you approve and hands sensitive matters to your team. It doesn&rsquo;t give legal, medical or financial advice, and you set the rules.</p></details>
       <details><summary>Can I keep my phone number? Does it replace my receptionist?</summary><p>Yes, and no. It runs on your main number with conditional call forwarding, so your phones still ring first. It backs your team up.</p></details>
-      <details><summary>What does it cost?</summary><p>A 30-day paid trial is $200. After that you can stop, or continue for $350/month. API costs depend on how many inquiries you receive, and we estimate them on your free consultation.</p></details>
+      <details><summary>What does it cost?</summary><p>AI Capture is a $200 30-day trial, then $350/month. Local Growth Engine is $799&ndash;$999/month plus a recommended $500&ndash;$1,500/month ad spend. Enterprise is $1,500&ndash;$2,500/month plus $2,500+/month ad spend. API costs depend on volume. We estimate it all on your free consultation.</p></details>
       <details><summary>Where is my data stored?</summary><p>That depends on the platform we set up for you. We confirm storage and retention with you before launch.</p></details>
     </div>
   </div>
@@ -810,7 +865,7 @@
     <div class="sec-head">
       <div class="eyebrow">Free consultation</div>
       <h2 style="color:#fff;">Let&rsquo;s improve how your business handles customer inquiries.</h2>
-      <p>Tell us about your business and pick a time. Your free consultation is on Zoom.</p>
+      <p>Book a free consultation and we will show you. Tell us a little about your business and pick a time.</p>
     </div>
     <form class="form-card" id="consult" action="https://formsubmit.co/temosho.media@gmail.com" method="POST" novalidate>
       <input type="hidden" name="_subject" value="New consultation request — Temosho Media Administrative AI">
@@ -825,11 +880,11 @@
         <div class="stp-step" data-kind="text" data-req="1"><label class="stp-q">What&rsquo;s the best phone number?</label><input name="Phone" type="tel" placeholder="Your phone number"></div>
         <div class="stp-step" data-kind="text" data-req="1"><label class="stp-q">What&rsquo;s your business called?</label><input name="Business Name" type="text" placeholder="Business name"></div>
         <div class="stp-step" data-kind="choice" data-req="1"><div class="stp-q">Which industry are you in?</div><div class="checks"><label><input type="radio" name="Industry" value="Law firm"> Law firm</label><label><input type="radio" name="Industry" value="Dental or medical clinic"> Dental or medical clinic</label><label><input type="radio" name="Industry" value="Hotel or hospitality"> Hotel or hospitality</label><label><input type="radio" name="Industry" value="Restaurant or cafe"> Restaurant or caf&eacute;</label><label><input type="radio" name="Industry" value="Veterinary clinic"> Veterinary clinic</label><label><input type="radio" name="Industry" value="Tradesperson or home services"> Tradesperson or home services</label><label><input type="radio" name="Industry" value="Beauty salon or med spa"> Beauty salon or med spa</label><label><input type="radio" name="Industry" value="Auto service or dealership"> Auto service or dealership</label><label><input type="radio" name="Industry" value="Other"> Other</label></div></div>
-        <div class="stp-step" data-kind="multi" data-req="0"><div class="stp-q">What do you need?<small>Optional. Pick any that apply.</small></div><div class="checks"><label><input type="checkbox" name="Interested In" value="Inbound calls & reception"> Inbound calls &amp; reception</label><label><input type="checkbox" name="Interested In" value="Email, social media and website replies"> Email, social &amp; website replies</label><label><input type="checkbox" name="Interested In" value="Bookings & reservations"> Bookings &amp; reservations</label><label><input type="checkbox" name="Interested In" value="Custom automated workflows"> Custom automated workflows</label><label><input type="checkbox" name="Interested In" value="Something else"> Something else</label></div></div>
+        <div class="stp-step" data-kind="multi" data-req="0"><div class="stp-q">What do you need?<small>Optional. Pick any that apply.</small></div><div class="checks"><label><input type="checkbox" name="Interested In" value="Inbound calls & reception"> Inbound calls &amp; reception</label><label><input type="checkbox" name="Interested In" value="Email, social media and website replies"> Email, social &amp; website replies</label><label><input type="checkbox" name="Interested In" value="Bookings & reservations"> Bookings &amp; reservations</label><label><input type="checkbox" name="Interested In" value="Digital marketing (more leads)"> Digital marketing (more leads)</label><label><input type="checkbox" name="Interested In" value="Custom automated workflows"> Custom automated workflows</label><label><input type="checkbox" name="Interested In" value="Something else"> Something else</label></div></div>
         <div class="stp-step" data-kind="choice" data-req="1"><div class="stp-q">Are you the owner or managing partner, or can you approve this?</div><div class="checks"><label><input type="radio" name="Role / Authority" value="Owner / managing partner"> I&rsquo;m the owner / managing partner</label><label><input type="radio" name="Role / Authority" value="Can approve this"> I can approve this</label><label><input type="radio" name="Role / Authority" value="Need to ask the owner or partner"> I&rsquo;d need to ask the owner or partner</label></div><div class="hint" id="role-hint" hidden>No problem. Please bring the owner or partner to the call so you can decide together.</div></div>
         <div class="stp-step" data-kind="choice" data-req="1"><div class="stp-q">Roughly how many inquiries do you get each month?</div><div class="checks"><label><input type="radio" name="Monthly Inquiries" value="Fewer than 10"> Fewer than 10</label><label><input type="radio" name="Monthly Inquiries" value="10 to 30"> 10 to 30</label><label><input type="radio" name="Monthly Inquiries" value="30 to 100"> 30 to 100</label><label><input type="radio" name="Monthly Inquiries" value="100 or more"> 100 or more</label></div></div>
         <div class="stp-step" data-kind="choice" data-req="1"><div class="stp-q">Where are you losing the most money right now?</div><div class="checks"><label><input type="radio" name="Biggest Bottleneck" value="Not enough inquiries"> Not enough inquiries</label><label><input type="radio" name="Biggest Bottleneck" value="Calls and messages go unanswered"> Calls and messages go unanswered</label><label><input type="radio" name="Biggest Bottleneck" value="Front desk / intake overwhelmed"> Front desk / intake is overwhelmed</label></div></div>
-        <div class="stp-step" data-kind="choice" data-req="1"><div class="stp-q">You start with a 30-day paid trial for $200, then $350/month if you continue (API costs, based on your inquiry volume, are estimated on the call). Ready to start within 30 days?</div><div class="checks"><label><input type="radio" name="Ready To Start Within 30 Days" value="Yes, within 30 days"> Yes, within 30 days</label><label><input type="radio" name="Ready To Start Within 30 Days" value="Maybe, I need more information"> Maybe, I need more information</label><label><input type="radio" name="Ready To Start Within 30 Days" value="Not yet"> Not yet</label></div></div>
+        <div class="stp-step" data-kind="choice" data-req="1"><div class="stp-q">Plans start with a $200 30-day AI trial, then $350/month, or from $799/month with digital marketing included (ad spend is paid directly to Google/Meta). Ready to start within 30 days?</div><div class="checks"><label><input type="radio" name="Ready To Start Within 30 Days" value="Yes, within 30 days"> Yes, within 30 days</label><label><input type="radio" name="Ready To Start Within 30 Days" value="Maybe, I need more information"> Maybe, I need more information</label><label><input type="radio" name="Ready To Start Within 30 Days" value="Not yet"> Not yet</label></div></div>
         <div class="stp-step" data-kind="text" data-req="1"><label class="stp-q">Which date suits you for the Zoom call?</label><input id="f-date" name="Preferred Date" type="date" placeholder=""></div>
         <div class="stp-step" data-kind="choice" data-req="1"><div class="stp-q">What time of day suits you?</div><div class="checks"><label><input type="radio" name="Preferred Time" value="Morning"> Morning</label><label><input type="radio" name="Preferred Time" value="Afternoon"> Afternoon</label><label><input type="radio" name="Preferred Time" value="Evening"> Evening</label></div></div>
         <div class="stp-step" data-kind="text" data-req="0"><label class="stp-q">What&rsquo;s your timezone?<small>Optional</small></label><input name="Timezone" type="text" placeholder="e.g. SAST, EST, GMT"></div>
@@ -855,7 +910,7 @@
     <div class="up-card in-about" id="upsell">
       <div class="eyebrow">Need more leads?</div>
       <h2>Not receiving enough inquiries &amp; consultations?</h2>
-      <p>Fill up a small form and tell us how you&rsquo;re actually running your digital marketing. We&rsquo;ll schedule a free consultation call to help you improve your marketing strategy and get more leads.</p>
+      <p>Tell us how you&rsquo;re actually running your digital marketing today. We&rsquo;ll schedule a free consultation call to show you how the Local Growth Engine could bring in more leads.</p>
       <form id="upform" action="https://formsubmit.co/temosho.media@gmail.com" method="POST" novalidate>
         <input type="hidden" name="_subject" value="Marketing help request — upsell form">
         <input type="hidden" name="_template" value="table">
